@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Pendaftaran Mahasiswa Baru</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Form Pendaftaran Mahasiswa Baru</h2>
+    <ul class="progressbar">
+      <li class="active">Data Diri</li>
+      <li>Alamat</li>
+      <li>Pendidikan</li>
+      <li>Data Orang Tua</li>
+      <li>Dokumen</li>
+      <li>Review</li>
+    </ul>
+
+    <form id="regForm">
+      <div class="step active">
+        <label>Nama Lengkap:</label>
+        <input type="text" name="nama" required>
+        <label>NIK:</label>
+        <input type="text" name="nik" required>
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <label>No HP:</label>
+        <input type="text" name="hp" required>
+      </div>
+
+      <div class="step">
+        <label>Alamat Lengkap:</label>
+        <textarea name="alamat" required></textarea>
+        <label>Kecamatan:</label>
+        <input type="text" name="kecamatan" required>
+        <label>Kota:</label>
+        <input type="text" name="kota" required>
+        <label>Kode Pos:</label>
+        <input type="text" name="kodepos" required>
+      </div>
+
+      <div class="step">
+        <label>Asal Sekolah:</label>
+        <input type="text" name="asal_sekolah" required>
+        <label>Alamat Sekolah:</label>
+        <input type="text" name="alamat_sekolah" required>
+        <label>Kode Pos Sekolah:</label>
+        <input type="text" name="kodepos_sekolah" required>
+        <label>Tahun Lulus:</label>
+        <input type="number" name="tahun_lulus" required>
+        <label>Jurusan yang Diambil:</label>
+        <select name="jurusan" required>
+          <option value="">--Pilih Jurusan--</option>
+          <option>Teknik Informatika</option>
+          <option>Sistem Informasi</option>
+          <option>Manajemen</option>
+          <option>Akuntansi</option>
+          <option>Hukum</option>
+        </select>
+        <label>Program Studi yang Diambil:</label>
+        <select name="program_studi" required>
+          <option value="">--Pilih Program Studi--</option>
+          <option>S1</option>
+          <option>S2</option>
+          <option>D3</option>
+        </select>
+      </div>
+
+      <div class="step">
+        <label>Nama Ayah:</label>
+        <input type="text" name="nama_ayah" required>
+        <label>Pekerjaan Ayah:</label>
+        <input type="text" name="pekerjaan_ayah" required>
+        <label>Nama Ibu:</label>
+        <input type="text" name="nama_ibu" required>
+        <label>Pekerjaan Ibu:</label>
+        <input type="text" name="pekerjaan_ibu" required>
+        <label>No HP Orang Tua:</label>
+        <input type="text" name="hp_ortu" required>
+      </div>
+
+      <div class="step">
+        <label>Foto Diri (.jpg/.png):</label>
+        <input type="file" name="foto_diri" accept=".jpg,.jpeg,.png" required>
+        <label>Foto Ijazah (.jpg/.png):</label>
+        <input type="file" name="foto_ijazah" accept=".jpg,.jpeg,.png" required>
+        <label>Foto Kartu Keluarga (.jpg/.png):</label>
+        <input type="file" name="foto_kk" accept=".jpg,.jpeg,.png" required>
+        <label>Dokumen Pendukung (.jpg/.png):</label>
+        <input type="file" name="dok_pendukung" accept=".jpg,.jpeg,.png">
+      </div>
+
+      <div class="step">
+        <h3>Review Data</h3>
+        <div class="preview-box" id="preview"></div>
+      </div>
+
+      <div class="buttons">
+        <button type="button" id="prevBtn">Sebelumnya</button>
+        <button type="button" id="nextBtn">Lanjut</button>
+        <button type="submit" id="submitBtn" style="display:none;">Kirim</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
